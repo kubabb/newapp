@@ -23,7 +23,7 @@ public class MainActivity extends AppCompatActivity {
         });
 
         Button myButton = new Button(this);
-
+        System.out.println("txt");
 
         Button myButton2 = new Button(this);
 
