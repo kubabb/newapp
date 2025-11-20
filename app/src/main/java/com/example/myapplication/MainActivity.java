@@ -23,7 +23,9 @@ public class MainActivity extends AppCompatActivity {
         });
 
         Button myButton = new Button(this);
-        myButton.setText("Kliknij mnie");
-        setContentView(myButton);
+
+
+        Button myButton2 = new Button(this);
+
     }
 }
