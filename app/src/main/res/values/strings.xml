@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="group_label">Gr</string>
+    <string name="name_label">Imię, Nazwisko</string>
+    <string name="class_label">Klasa</string>
+    <string name="class_value">4d</string>
+    <string name="technician">Technik</string>
+    <string name="programmer">Programista</string>
+    <string name="button_label">Button</string>
+    <string name="group_number">2</string>
+</resources>
